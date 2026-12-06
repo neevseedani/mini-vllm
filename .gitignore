@@ -13,4 +13,5 @@ build/
 .DS_Store
 results/*.json
 !results/.gitkeep
+!results/tiny_cpu.json
 PROGRESS.md

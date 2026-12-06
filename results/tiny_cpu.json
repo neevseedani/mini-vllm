@@ -1,0 +1,65 @@
+{
+  "machine": "Darwin arm64, device=cpu",
+  "rows": [
+    {
+      "mode": "naive",
+      "throughput_tok_s": 3197.91,
+      "ttft_p50_ms": 0.54,
+      "ttft_p99_ms": 5.22,
+      "itl_p50_ms": 0.23,
+      "itl_p99_ms": 1.69,
+      "requests": 16,
+      "output_tokens": 256,
+      "wall_s": 0.08,
+      "machine": "Darwin arm64, device=cpu"
+    },
+    {
+      "mode": "static",
+      "throughput_tok_s": 4040.07,
+      "ttft_p50_ms": 0.5,
+      "ttft_p99_ms": 0.88,
+      "itl_p50_ms": 0.22,
+      "itl_p99_ms": 0.36,
+      "requests": 16,
+      "output_tokens": 256,
+      "wall_s": 0.063,
+      "machine": "Darwin arm64, device=cpu"
+    },
+    {
+      "mode": "continuous",
+      "throughput_tok_s": 3904.87,
+      "ttft_p50_ms": 0.52,
+      "ttft_p99_ms": 0.73,
+      "itl_p50_ms": 0.23,
+      "itl_p99_ms": 0.45,
+      "requests": 16,
+      "output_tokens": 256,
+      "wall_s": 0.066,
+      "machine": "Darwin arm64, device=cpu"
+    },
+    {
+      "mode": "paged",
+      "throughput_tok_s": 3090.4,
+      "ttft_p50_ms": 0.58,
+      "ttft_p99_ms": 0.7,
+      "itl_p50_ms": 0.29,
+      "itl_p99_ms": 0.51,
+      "requests": 16,
+      "output_tokens": 256,
+      "wall_s": 0.083,
+      "machine": "Darwin arm64, device=cpu"
+    },
+    {
+      "mode": "prefix",
+      "throughput_tok_s": 2894.73,
+      "ttft_p50_ms": 0.6,
+      "ttft_p99_ms": 0.92,
+      "itl_p50_ms": 0.31,
+      "itl_p99_ms": 0.63,
+      "requests": 16,
+      "output_tokens": 256,
+      "wall_s": 0.088,
+      "machine": "Darwin arm64, device=cpu"
+    }
+  ]
+}
