@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mini-vllm"
+version = "0.1.0"
+description = "Small LLM inference server with continuous batching and a paged KV cache."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = [
+  "torch>=2.1",
+  "transformers>=4.40",
+  "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+serve = ["fastapi>=0.110", "uvicorn>=0.29", "sse-starlette>=2.0"]
+dev = ["pytest>=8", "fastapi>=0.110", "uvicorn>=0.29", "sse-starlette>=2.0", "httpx>=0.25"]
+
+[project.scripts]
+mini-vllm = "minivllm.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["minivllm*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+  "slow: model forward / server integration (skip under machine load with -m 'not slow')",
+]
